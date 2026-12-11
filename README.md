@@ -1,119 +1,148 @@
 # 🏨 Wanderlust – Hotel Booking & Listing Platform
 
-A full-stack web application that allows users to explore, create, edit, and manage hotel listings. Users can register, log in securely, upload property images, and share reviews. The application follows the MVC architecture and provides a responsive and user-friendly experience.
+A full-stack hotel listing and booking platform inspired by Airbnb. Wanderlust allows users to explore accommodation listings, create and manage their own properties, upload images, and share reviews.
 
-## 🚀 Features
+🌐 **Live Demo:** https://wanderlust-coap.onrender.com
 
-- User Registration & Login Authentication
-- Secure Authorization
-- Create, Edit & Delete Hotel Listings
-- Image Upload for Listings
-- Add, Edit & Delete Reviews
-- Responsive User Interface
-- Form Validation
-- Error Handling
-- RESTful Routing
-- MVC Architecture
+📂 **GitHub Repository:** https://github.com/sayali26-web/Wanderlust
+
+---
+
+## ✨ Features
+
+- **User Authentication:** Secure user registration and login.
+- **Authorization:** Only listing owners can edit or delete their listings.
+- **Property Management:** Create, view, edit, and delete hotel listings.
+- **Image Upload:** Upload and manage property images using Cloudinary.
+- **Reviews & Ratings:** Users can add and delete reviews.
+- **Responsive Design:** User-friendly interface for different screen sizes.
+- **Form Validation:** Validate user input before submitting forms.
+- **Error Handling:** Handle application errors with custom error pages.
+- **Flash Messages:** Display success and error notifications.
+
+---
 
 ## 🛠️ Tech Stack
 
-### Frontend
-- HTML
-- CSS
-- Bootstrap
-- JavaScript
-- EJS
+| Category | Technologies |
+|---|---|
+| Frontend | HTML, CSS, Bootstrap, JavaScript, EJS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Authentication | Passport.js |
+| Image Storage | Cloudinary |
+| Session Management | Express-session, Connect-Mongo |
+| Architecture | MVC Architecture |
+| Deployment | Render |
+| Version Control | Git, GitHub |
 
-### Backend
-- Node.js
-- Express.js
+---
 
-### Database
-- MongoDB
-- Mongoose
+## 📸 Screenshots
 
-### Tools
-- Git
-- GitHub
+Screenshots of the application will be added here.
 
-## 📁 Project Structure
+| Home Page | Property Listings |
+|---|---|
+| Add Screenshot | Add Screenshot |
 
-```
+| Login Page | Listing Details |
+|---|---|
+| Add Screenshot | Add Screenshot |
+
+---
+
+## 📂 Project Structure
+
+```text
 Wanderlust/
-│── models/
-│── routes/
-│── controllers/
-│── views/
-│── public/
-│── middleware/
-│── utils/
-│── init/
-│── app.js
-│── package.json
-│── README.md
+│
+├── controllers/
+├── models/
+├── routes/
+├── views/
+├── public/
+├── middleware/
+├── utils/
+├── init/
+│
+├── app.js
+├── package.json
+├── package-lock.json
+└── README.md
 ```
 
-## ⚙️ Installation
+---
 
-1. Clone the repository
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally.
+
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/sayali26-web/Wanderlust.git
 ```
 
-2. Navigate to the project folder
+**2. Navigate to the project directory**
 
 ```bash
 cd Wanderlust
 ```
 
-3. Install dependencies
+**3. Install dependencies**
 
 ```bash
 npm install
 ```
 
-4. Create a `.env` file and add your environment variables.
+**4. Configure environment variables**
 
-5. Start the server
+Create a `.env` file in the root directory.
+
+Add the following variables:
+
+```env
+ATLASDB_URL=your_mongodb_connection_string
+SECRET=your_session_secret
+CLOUD_NAME=your_cloudinary_cloud_name
+CLOUD_API_KEY=your_cloudinary_api_key
+CLOUD_API_SECRET=your_cloudinary_api_secret
+```
+
+**5. Start the application**
 
 ```bash
 node app.js
 ```
 
-or
+**6. Open in your browser**
 
-```bash
-npm start
-```
-
-6. Open your browser and visit
-
-```
+```text
 http://localhost:8080
 ```
 
-## 📸 Screenshots
+---
 
-Add screenshots of:
+## 🎯 Key Learning Outcomes
 
-- Home Page
-- Login Page
-- Hotel Listings
-- Add Listing
-- Review Section
+- Developed a full-stack web application using Node.js and Express.js.
+- Implemented user authentication and authorization.
+- Built CRUD functionality for property listings and reviews.
+- Integrated MongoDB for database management.
+- Integrated Cloudinary for image uploads.
+- Implemented MVC architecture and RESTful routing.
+- Deployed the application using Render.
 
-## 🎯 Learning Outcomes
-
-- Built a complete full-stack web application using Node.js, Express.js, MongoDB, and EJS.
-- Implemented authentication and authorization.
-- Developed RESTful APIs and CRUD functionality.
-- Applied MVC architecture for better code organization.
-- Improved debugging and problem-solving skills through real-world development.
+---
 
 ## 👩‍💻 Author
 
 **Sayali Mahendra Jatar**
 
 - LinkedIn: https://www.linkedin.com/in/sayalijatar
-- GitHub: https://github.com/sayali26-web
+- GitHub: [sayali26-web](https://github.com/sayali26-web)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
